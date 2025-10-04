@@ -1,0 +1,122 @@
+/* Dark Theme Overrides */
+
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+.dark-mode .bg-light {
+    background-color: #2c2c2c !important;
+}
+
+.dark-mode .bg-white {
+    background-color: #252525 !important;
+}
+
+.dark-mode .border {
+    border-color: #444 !important;
+}
+
+.dark-mode .card {
+    background-color: #2c2c2c;
+    border-color: #444;
+}
+
+.dark-mode .card-header,
+.dark-mode .card-footer {
+    background-color: #333;
+    border-bottom-color: #444;
+    border-top-color: #444;
+}
+
+.dark-mode .navbar-dark.bg-dark {
+    background-color: #212529 !important; /* Keep default dark navbar */
+}
+
+.dark-mode .navbar-light {
+    background-color: #2c2c2c;
+}
+
+.dark-mode .form-control {
+    background-color: #333;
+    color: #f8f9fa;
+    border-color: #555;
+}
+
+.dark-mode .form-control:focus {
+    background-color: #333;
+    color: #f8f9fa;
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.dark-mode .form-control::placeholder {
+    color: #888;
+}
+
+.dark-mode .list-group-item {
+    background-color: #2c2c2c;
+    border-color: #444;
+}
+
+.dark-mode .table {
+    color: #e0e0e0;
+}
+
+.dark-mode .table-hover tbody tr:hover {
+    background-color: #3a3a3a;
+    color: #fff;
+}
+
+.dark-mode thead th {
+    border-bottom-color: #555;
+}
+
+.dark-mode .table-bordered,
+.dark-mode .table-bordered td,
+.dark-mode .table-bordered th {
+    border-color: #444;
+}
+
+.dark-mode .text-muted {
+    color: #aaa !important;
+}
+
+.dark-mode .btn-secondary {
+    background-color: #5a6268;
+    border-color: #545b62;
+}
+
+.dark-mode .dropdown-menu {
+    background-color: #2c2c2c;
+    border-color: #444;
+}
+
+.dark-mode .dropdown-item {
+    color: #e0e0e0;
+}
+
+.dark-mode .dropdown-item:hover,
+.dark-mode .dropdown-item:focus {
+    color: #fff;
+    background-color: #3a3a3a;
+}
+
+.dark-mode .dropdown-divider {
+    border-top-color: #444;
+}
+
+.dark-mode .nav-pills .nav-link {
+    color: #ccc;
+}
+
+.dark-mode .nav-pills .nav-link.active {
+    background-color: #0d6efd;
+}
+
+.dark-mode a {
+    color: #6caddf;
+}
+.dark-mode a:hover {
+    color: #8fceff;
+}

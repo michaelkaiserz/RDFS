@@ -1,0 +1,86 @@
+/* Custom styles for FileHost */
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+.card-header h4 {
+    margin-bottom: 0;
+}
+
+.progress {
+    height: 30px;
+    font-size: 1rem;
+}
+
+.preview-thumbnail {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+.icon-lg {
+    font-size: 1.5rem;
+}
+
+/* View Switcher Styles */
+.view-container {
+    display: block; /* Initially show list view */
+}
+
+#grid-view {
+    display: none; /* Initially hide grid view */
+}
+
+.file-card {
+    text-align: center;
+    border: 1px solid #e9ecef;
+    border-radius: .375rem;
+    padding: 1rem;
+    position: relative;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    word-wrap: break-word;
+}
+
+.file-card-icon {
+    font-size: 3rem;
+    margin-bottom: 0.75rem;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.file-card-icon .preview-thumbnail {
+    max-width: 100%;
+    max-height: 48px; /* 3rem */
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+
+.file-card-name {
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.file-card-actions {
+    margin-top: auto;
+}
+
+/* Dark Mode Grid View */
+body.dark-mode .file-card {
+    background-color: #2c2c2c;
+    border-color: #444;
+}
